@@ -1,0 +1,12 @@
+*.pyc
+*.csv
+*.log*
+*.ipynb
+*test_data*
+*.pkl
+*.json
+store/*
+*.parquet
+*.txt
+**/fix_cfgs/**
+**/__pycache__/**
