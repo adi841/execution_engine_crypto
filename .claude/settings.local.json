@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import sys; sys.path.insert\\(0,'data'\\); import oracle_crypto\")",
+      "Bash(conda run *)",
+      "Bash(cd /home/rocky/codebase/execution_engine_crypto *)",
+      "Read(//tmp/**)",
+      "Bash(bash -c 'ulimit -Hn 50000 2>&1 && echo \"raised hard OK; now soft:\" && ulimit -Sn 50000 && ulimit -n')",
+      "Bash(break)",
+      "Bash(python3 -)",
+      "Bash(grep -aB1 'Error parsing order info' /tmp/claude-1000/-home-rocky-codebase-execution-engine-crypto/2605269b-d33e-4649-8b53-99c2e2e1373a/scratchpad/zmq5.log)",
+      "Bash(awk '{print $2}')",
+      "Bash(kill -9 924957)",
+      "Bash(echo \"feed relaunched pid=$!\")",
+      "Bash(awk '/16:46:05: window tick/,/all case orders terminal/' /tmp/claude-1000/-home-rocky-codebase-execution-engine-crypto/2605269b-d33e-4649-8b53-99c2e2e1373a/tasks/bfnfrd7ap.output)",
+      "Bash(cat >> *)",
+      "Bash(F=/tmp/claude-1000/-home-rocky-codebase-execution-engine-crypto/2605269b-d33e-4649-8b53-99c2e2e1373a/tasks/b3om4ynw2.output; sed -n '/venue combos this case/,/EVIDENCE 4/p' \"$F\" | head -10; tail -8 \"$F\"; grep -c \"CROSS at one mid\" \"$F\")",
+      "Bash(F=/tmp/claude-1000/-home-rocky-codebase-execution-engine-crypto/2605269b-d33e-4649-8b53-99c2e2e1373a/tasks/bp5fdx18t.output; sed -n '/EVIDENCE 5/,$p' \"$F\" | head -14; echo ---TRACEBACK---; grep -A8 \"Error getting order detail for ZAWt\" /home/rocky/codebase/execution_engine_crypto/logging_files/get_order_detail.log | head -10)",
+      "Bash(conda env *)",
+      "Read(//usr/lib64/**)",
+      "Bash(openssl version *)",
+      "Bash(timeout 120 python shm_main.py --create 1 --track 1 --force_create 1)",
+      "Bash(ldd psycopg2/_psycopg*.so)",
+      "Bash(python -c \"import sys;print\\(sys.version\\)\")",
+      "Bash(pip list *)",
+      "Bash(conda list *)",
+      "Bash(objdump -x psycopg2/_psycopg*.so)",
+      "Bash(python *)"
+    ],
+    "additionalDirectories": [
+      "/home/rocky/codebase/execution_engine_crypto/clients/magha_som/trading_app/pair_netting",
+      "/tmp/claude-1000/-home-rocky-codebase-execution-engine-crypto/2605269b-d33e-4649-8b53-99c2e2e1373a/tasks"
+    ]
+  }
+}

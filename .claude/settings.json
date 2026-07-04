@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sudo -n ss -xlp)",
+      "Read(//proc/**)",
+      "Bash(echo \"launched pid=$!\")",
+      "Bash(kill -0 1957)",
+      "Bash(cat >> *)",
+      "Bash(F=/tmp/claude-1000/-home-rocky-codebase-execution-engine-crypto/2605269b-d33e-4649-8b53-99c2e2e1373a/tasks/bjlzt2ji9.output; sed -n '/EVIDENCE 5/,$p' \"$F\")",
+      "Bash(pkill -f \"ZMQ_SERVER.py --load_staged_orders\")",
+      "Bash(pgrep -f \"ZMQ_SERVER.py --load\")",
+      "Bash(nohup conda run -n py_exec --no-capture-output python ZMQ_SERVER.py --load_staged_orders 0 --track_memory 0)",
+      "Bash(pgrep -af \"websocket_data.py\" | grep -v zsh; echo SEP; tail -3 /home/rocky/codebase/execution_engine_crypto/logging_files/shm_creator.log; echo SEP; ls -la /dev/shm/ 2>/dev/null | grep -i \"dbn\\\\|status\" | head -5)",
+      "Read(//dev/shm/**)",
+      "Bash(ls -l /proc/271309/fd 2>/dev/null | grep -i \"lock\\\\|deleted\" | head -5; echo SEP; stat -c \"inode=%i mtime=%y\" /tmp/shm_main.lock)",
+      "Read(//proc/271309/fd/**)",
+      "Bash(F=/tmp/claude-1000/-home-rocky-codebase-execution-engine-crypto/2605269b-d33e-4649-8b53-99c2e2e1373a/tasks/bz0b1sino.output; sed -n '/EVIDENCE 2/,/EVIDENCE 4/p' \"$F\" | head -22; tail -10 \"$F\"; echo SEP_STALE_HISTORY; grep -h \"STALE BBO BTC\" /home/rocky/codebase/execution_engine_crypto/logging_files/pair_netting_alert.log 2>/dev/null | head -2; grep -h \"STALE BBO BTC\" /home/rocky/codebase/execution_engine_crypto/logging_files/pair_netting_alert.log | tail -1)"
+    ],
+    "additionalDirectories": [
+      "/home/rocky/codebase/execution_engine_crypto/clients/magha_som/trading_app/pair_netting",
+      "/tmp/claude-1000/-home-rocky-codebase-execution-engine-crypto/2605269b-d33e-4649-8b53-99c2e2e1373a/tasks"
+    ]
+  }
+}
